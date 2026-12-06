@@ -1,0 +1,204 @@
+[
+ {
+  "name": "yolo11s_512_long",
+  "weights": "yolo11s.pt",
+  "epochs": 250,
+  "batch": 8,
+  "imgsz": 512,
+  "close_mosaic": 40,
+  "cos_lr": false,
+  "optimizer": "auto",
+  "lr0": 0.01,
+  "lrf": 0.01,
+  "aug": {
+   "degrees": 10.0,
+   "translate": 0.1,
+   "scale": 0.5,
+   "fliplr": 0.5,
+   "flipud": 0.5,
+   "mosaic": 1.0,
+   "mixup": 0.0,
+   "hsv_h": 0.0,
+   "hsv_s": 0.0,
+   "hsv_v": 0.4
+  },
+  "train_seconds": 14886.291536569595,
+  "sec_per_epoch": 59.343620883534136,
+  "peak_vram_mb": 3374.317568,
+  "latency_ms": 15.071939539026332,
+  "map50_ours": 0.7035740765270543,
+  "per_class_ap50": {
+   "crazing": 0.4108463225987971,
+   "inclusion": 0.6923540215813921,
+   "patches": 0.9305096131242918,
+   "pitted_surface": 0.8318566544347712,
+   "rolled_in_scale": 0.57103148109814,
+   "scratches": 0.784846366324933
+  },
+  "per_class_full": {
+   "crazing": {
+    "ap50": 0.4108463225987971,
+    "n_gt": 102,
+    "n_pred": 2638,
+    "tp_at_thr": 35.0,
+    "fp_at_thr": 35.0,
+    "fn_at_thr": 67.0,
+    "precision_at_thr": 0.5,
+    "recall_at_thr": 0.3431372549019608
+   },
+   "inclusion": {
+    "ap50": 0.6923540215813921,
+    "n_gt": 149,
+    "n_pred": 2387,
+    "tp_at_thr": 95.0,
+    "fp_at_thr": 49.0,
+    "fn_at_thr": 54.0,
+    "precision_at_thr": 0.6597222222222222,
+    "recall_at_thr": 0.6375838926174496
+   },
+   "patches": {
+    "ap50": 0.9305096131242918,
+    "n_gt": 152,
+    "n_pred": 1274,
+    "tp_at_thr": 139.0,
+    "fp_at_thr": 23.0,
+    "fn_at_thr": 13.0,
+    "precision_at_thr": 0.8580246913580247,
+    "recall_at_thr": 0.9144736842105263
+   },
+   "pitted_surface": {
+    "ap50": 0.8318566544347712,
+    "n_gt": 66,
+    "n_pred": 855,
+    "tp_at_thr": 49.0,
+    "fp_at_thr": 10.0,
+    "fn_at_thr": 17.0,
+    "precision_at_thr": 0.8305084745762712,
+    "recall_at_thr": 0.7424242424242424
+   },
+   "rolled_in_scale": {
+    "ap50": 0.57103148109814,
+    "n_gt": 93,
+    "n_pred": 2656,
+    "tp_at_thr": 57.0,
+    "fp_at_thr": 65.0,
+    "fn_at_thr": 36.0,
+    "precision_at_thr": 0.4672131147540984,
+    "recall_at_thr": 0.6129032258064516
+   },
+   "scratches": {
+    "ap50": 0.784846366324933,
+    "n_gt": 79,
+    "n_pred": 766,
+    "tp_at_thr": 61.0,
+    "fp_at_thr": 26.0,
+    "fn_at_thr": 18.0,
+    "precision_at_thr": 0.7011494252873564,
+    "recall_at_thr": 0.7721518987341772
+   }
+  },
+  "best_weights": "C:\\Users\\zxc22\\OneDrive\\桌面\\claude file\\FactoryVision\\work\\stage3_sweep\\yolo11s_512_long\\weights\\best.pt",
+  "device": "NVIDIA GeForce GTX 1650 Ti"
+ },
+ {
+  "name": "yolo26s_512_long",
+  "weights": "yolo26s.pt",
+  "epochs": 250,
+  "batch": 8,
+  "imgsz": 512,
+  "close_mosaic": 40,
+  "cos_lr": false,
+  "optimizer": "auto",
+  "lr0": 0.01,
+  "lrf": 0.01,
+  "aug": {
+   "degrees": 10.0,
+   "translate": 0.1,
+   "scale": 0.5,
+   "fliplr": 0.5,
+   "flipud": 0.5,
+   "mosaic": 1.0,
+   "mixup": 0.0,
+   "hsv_h": 0.0,
+   "hsv_s": 0.0,
+   "hsv_v": 0.4
+  },
+  "train_seconds": 15279.533928394318,
+  "sec_per_epoch": 60.938454618473905,
+  "peak_vram_mb": 3785.35936,
+  "latency_ms": 14.217209815979004,
+  "map50_ours": 0.6735898722392886,
+  "per_class_ap50": {
+   "crazing": 0.33317318519852956,
+   "inclusion": 0.6944484682308247,
+   "patches": 0.9188573671622159,
+   "pitted_surface": 0.7926658036908174,
+   "rolled_in_scale": 0.5938987718309549,
+   "scratches": 0.7084956373223883
+  },
+  "per_class_full": {
+   "crazing": {
+    "ap50": 0.33317318519852956,
+    "n_gt": 102,
+    "n_pred": 2177,
+    "tp_at_thr": 32.0,
+    "fp_at_thr": 39.0,
+    "fn_at_thr": 70.0,
+    "precision_at_thr": 0.4507042253521127,
+    "recall_at_thr": 0.3137254901960784
+   },
+   "inclusion": {
+    "ap50": 0.6944484682308247,
+    "n_gt": 149,
+    "n_pred": 1854,
+    "tp_at_thr": 102.0,
+    "fp_at_thr": 45.0,
+    "fn_at_thr": 47.0,
+    "precision_at_thr": 0.6938775510204082,
+    "recall_at_thr": 0.6845637583892618
+   },
+   "patches": {
+    "ap50": 0.9188573671622159,
+    "n_gt": 152,
+    "n_pred": 1151,
+    "tp_at_thr": 136.0,
+    "fp_at_thr": 23.0,
+    "fn_at_thr": 16.0,
+    "precision_at_thr": 0.8553459119496856,
+    "recall_at_thr": 0.8947368421052632
+   },
+   "pitted_surface": {
+    "ap50": 0.7926658036908174,
+    "n_gt": 66,
+    "n_pred": 780,
+    "tp_at_thr": 49.0,
+    "fp_at_thr": 6.0,
+    "fn_at_thr": 17.0,
+    "precision_at_thr": 0.8909090909090909,
+    "recall_at_thr": 0.7424242424242424
+   },
+   "rolled_in_scale": {
+    "ap50": 0.5938987718309549,
+    "n_gt": 93,
+    "n_pred": 1816,
+    "tp_at_thr": 57.0,
+    "fp_at_thr": 45.0,
+    "fn_at_thr": 36.0,
+    "precision_at_thr": 0.5588235294117647,
+    "recall_at_thr": 0.6129032258064516
+   },
+   "scratches": {
+    "ap50": 0.7084956373223883,
+    "n_gt": 79,
+    "n_pred": 610,
+    "tp_at_thr": 61.0,
+    "fp_at_thr": 23.0,
+    "fn_at_thr": 18.0,
+    "precision_at_thr": 0.7261904761904762,
+    "recall_at_thr": 0.7721518987341772
+   }
+  },
+  "best_weights": "C:\\Users\\zxc22\\OneDrive\\桌面\\claude file\\FactoryVision\\work\\stage3_sweep\\yolo26s_512_long\\weights\\best.pt",
+  "device": "NVIDIA GeForce GTX 1650 Ti"
+ }
+]

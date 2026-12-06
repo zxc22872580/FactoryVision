@@ -1,0 +1,147 @@
+{
+ "baseline_map50": 0.7419211054363365,
+ "runs": [
+  {
+   "name": "yolov8s_640 (提交版)",
+   "arch": "YOLOv8s",
+   "imgsz": 640,
+   "epochs": 100,
+   "batch": 8,
+   "map50_ours": 0.7419211054363365,
+   "delta": 0.0,
+   "per_class_ap50": {
+    "crazing": 0.45593202941852645,
+    "inclusion": 0.7808799257026473,
+    "patches": 0.927719138331565,
+    "pitted_surface": 0.8487753836383982,
+    "rolled_in_scale": 0.5806730510721713,
+    "scratches": 0.8575471044547097
+   },
+   "ultralytics": {
+    "epochs_run": 100,
+    "best_map50": 0.75308,
+    "best_epoch": 95
+   },
+   "submitted": true
+  },
+  {
+   "name": "yolo11s_512_long",
+   "arch": "yolo11s",
+   "imgsz": 512,
+   "epochs": 250,
+   "batch": 8,
+   "map50_ours": 0.7035740765270543,
+   "delta": -0.03834702890928221,
+   "per_class_ap50": {
+    "crazing": 0.4108463225987971,
+    "inclusion": 0.6923540215813921,
+    "patches": 0.9305096131242918,
+    "pitted_surface": 0.8318566544347712,
+    "rolled_in_scale": 0.57103148109814,
+    "scratches": 0.784846366324933
+   },
+   "latency_ms": 15.071939539026332,
+   "train_hours": 4.135080982380443,
+   "sec_per_epoch": 59.343620883534136,
+   "ultralytics": {
+    "epochs_run": 250,
+    "best_map50": 0.75487,
+    "best_epoch": 145
+   },
+   "submitted": false
+  },
+  {
+   "name": "yolo26s_512_long",
+   "arch": "yolo26s",
+   "imgsz": 512,
+   "epochs": 250,
+   "batch": 8,
+   "map50_ours": 0.6735898722392886,
+   "delta": -0.06833123319704792,
+   "per_class_ap50": {
+    "crazing": 0.33317318519852956,
+    "inclusion": 0.6944484682308247,
+    "patches": 0.9188573671622159,
+    "pitted_surface": 0.7926658036908174,
+    "rolled_in_scale": 0.5938987718309549,
+    "scratches": 0.7084956373223883
+   },
+   "latency_ms": 14.217209815979004,
+   "train_hours": 4.244314980109532,
+   "sec_per_epoch": 60.938454618473905,
+   "ultralytics": {
+    "epochs_run": 250,
+    "best_map50": 0.76896,
+    "best_epoch": 196
+   },
+   "submitted": false
+  }
+ ],
+ "inference_tuning": {
+  "submitted": {
+   "weights": "../Team13_Stage3/stage3_model.pt",
+   "n_configs": 17,
+   "imgsz_scan": [
+    {
+     "imgsz": 416,
+     "map50": 0.723712601109059
+    },
+    {
+     "imgsz": 512,
+     "map50": 0.7310827487246332
+    },
+    {
+     "imgsz": 576,
+     "map50": 0.727831391098334
+    },
+    {
+     "imgsz": 640,
+     "map50": 0.7419211054363365
+    },
+    {
+     "imgsz": 704,
+     "map50": 0.7371899922653983
+    }
+   ],
+   "best": {
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.6,
+    "map50": 0.7419211054363365
+   }
+  },
+  "yolo11s_512": {
+   "weights": "stage3_sweep/yolo11s_512_long/weights/best.pt",
+   "n_configs": 7,
+   "imgsz_scan": [
+    {
+     "imgsz": 416,
+     "map50": 0.7067290287516238
+    },
+    {
+     "imgsz": 512,
+     "map50": 0.7035740765270543
+    },
+    {
+     "imgsz": 576,
+     "map50": 0.7036126285372398
+    },
+    {
+     "imgsz": 640,
+     "map50": 0.6553759380535409
+    },
+    {
+     "imgsz": 704,
+     "map50": 0.6317782981012716
+    }
+   ],
+   "best": {
+    "imgsz": 416,
+    "conf": 0.001,
+    "iou": 0.5,
+    "map50": 0.7069982494456442
+   }
+  }
+ },
+ "gpu": "NVIDIA GeForce GTX 1650 Ti (4 GB)"
+}

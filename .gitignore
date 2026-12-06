@@ -1,0 +1,33 @@
+# 可重新取得的大檔，不進版本庫（這是 .git 之前膨脹到 662 MB 的主因）
+
+# Ultralytics 會在需要時自動下載的 COCO 預訓練權重（約 270 MB）
+/work/*.pt
+
+# 由原始 STUDENT_PUBLIC 資料集轉成 YOLO 格式的副本（約 56 MB），可重建
+/work/det_dataset/
+
+# 訓練 log 與執行輸出
+*.log
+/work/logs/
+/work/runs/
+
+# 訓練過程的 checkpoint；提交用的那三顆在 Team13_StageN/ 裡，不受此規則影響
+/work/stage1_runs/**/*.pth
+/work/stage2_runs/**/*.pth
+/work/stage3_runs/**/*.pt
+/work/stage3_sweep/**/*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 舊版本庫的備份，確認無誤後可整個刪除
+/.git_old/
